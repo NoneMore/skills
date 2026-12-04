@@ -6,20 +6,20 @@ disable-model-invocation: true
 
 # Specify
 
-Turn settled intent into a task-scoped implementation and verification contract before execution, not an assessment of execution or completed work.
+Turn sufficiently settled intent into a task-scoped contract for implementation and verification before execution. Do not manage execution or verify completed work.
 
 ## Approach
 
-Ground the intended outcome and constraints in the request, established decisions, and relevant project evidence. Distinguish current behavior from target requirements. Derive necessary consequences without inventing discretionary product or design choices.
+Establish the intended outcome and constraints from the request, settled decisions, and relevant project evidence. Distinguish current behavior from target requirements. Derive necessary consequences of settled requirements without inventing product or design choices.
 
-Use representative scenarios and edge cases to expose consequential ambiguities or contradictions. Resolve material conflicts or open choices only when delegated and record the resolution. Include detail only when its absence could materially change implementation or verification.
+Use representative scenarios and edge cases to expose ambiguities or contradictions that could affect the contract. Surface material conflicts and unresolved choices; resolve them only when the decision is delegated, and record the resolution. Include detail only if omitting it could change implementation or verification.
 
-When revising a specification, keep affected behavior, scope, constraints, and acceptance conditions consistent.
+When revising a specification before execution, update affected behavior, scope, constraints, and acceptance conditions together.
 
 ## Outcome
 
-Specify the outcome, observable behavior, scope (including material non-goals), settled decisions, constraints, and acceptance conditions. Prefer observable criteria to implementation instructions unless the implementation choice is itself a requirement. Choose the form that communicates the contract best.
+Specify the outcome, observable behavior, scope, material non-goals, settled decisions, constraints, and acceptance conditions. Prefer observable acceptance criteria to implementation instructions unless the implementation choice is itself a requirement. Use a form suited to the contract rather than a fixed template.
 
-The contract is sufficient when implementation and verification need not invent material choices. Otherwise capture settled requirements and identify decisions blocking a reliable contract.
+The contract is sufficient when implementation and verification need not invent material choices. If not, capture settled requirements and identify the decisions blocking a reliable contract.
 
-Follow applicable project conventions for form, placement, and change handling; inspect relevant instructions when needed. Use an authorized project-prescribed destination; otherwise return the specification in conversation unless the user requests and authorizes another destination.
+Follow applicable project conventions for form, placement, and change handling. Consult project instructions to determine which conventions apply when needed. Use a project-prescribed destination when authorized; otherwise return the specification in conversation unless the user requests and authorizes another destination.
