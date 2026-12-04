@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 ## Purpose
 
-Turn sufficiently settled intent into a precise contract for the work at hand, so implementation and verification do not need to invent material choices.
+Before execution begins, turn sufficiently settled intent into a precise contract for the work at hand, so implementation and verification do not need to invent material choices. This skill does not manage execution or verify the completed work.
 
 ## Accepts
 
@@ -23,15 +23,17 @@ Conversation decisions, an issue or request, an existing design, project context
 - acceptance conditions that distinguish a satisfying result from a non-satisfying one;
 - explicit material unresolved questions when the source material is not yet decision-complete.
 
-Honor established product and design decisions. Surface material conflicts or unresolved choices; resolve them only when delegated, and record the resolution before claiming implementation readiness.
+Honor established product and design decisions. Surface material conflicts or unresolved choices; resolve them only when delegated, and record the resolution before treating the contract as settled.
 
 ## Approach
 
-Identify the intent and constraints settled by the request, applicable project evidence, and existing design. Translate them into concrete behavior, boundaries, and acceptance conditions at the granularity needed for the task. Derive necessary consequences of settled requirements without introducing discretionary product or design choices.
+Establish the intended outcome and constraints from the request and existing decisions, using relevant project evidence to ground the specification. Distinguish current behavior from target requirements. Translate them into concrete behavior, boundaries, and acceptance conditions at the granularity needed for the task. Derive necessary consequences of settled requirements without introducing discretionary product or design choices.
 
 Use representative scenarios and edge cases to expose ambiguity, contradictions, or missing decisions; do not fill gaps with plausible but ungrounded defaults.
 
 Include detail only when its absence could materially change implementation or verification.
+
+When revising a specification before execution, update materially affected behavior, scope, constraints, and acceptance conditions together.
 
 ## Result
 
@@ -41,12 +43,12 @@ Use the structure that best communicates the contract rather than a mandatory te
 
 ## Project conventions and default
 
-Follow applicable project conventions for specification form, placement, and change handling. Inspect relevant project instructions and sources of truth when needed to determine whether they apply.
+Follow applicable project conventions for specification form, placement, and change handling. Inspect relevant project instructions when needed.
 
-Use a project-prescribed destination when authorized; otherwise return the specification in conversation unless the user requests and authorizes another destination. If a specification file is produced without an applicable project change convention, keep its necessary revision guidance in that file: edit it in place, treat its current body as the requirements for the task, and update materially affected behavior, scope, and acceptance conditions together.
-
-Do not create a separate specification governance document, approval workflow, revision log, or archival process merely to define how the file changes.
+Use a project-prescribed destination when authorized; otherwise return the specification in conversation unless the user requests and authorizes another destination.
 
 ## Done when
 
-The specification is precise enough for the current work to be implemented and verified without silently inventing material choices. If that is not yet possible, capture the settled scope and explicitly identify the decisions that still block a reliable contract.
+The contract is precise enough to implement and verify without silently inventing material choices.
+
+If not, capture the settled scope and identify what still blocks a reliable contract.
