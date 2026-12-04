@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 ## Purpose
 
-Break down engineering work into actionable units whose boundaries and dependencies make execution easier.
+Before execution begins, break down engineering work into actionable units whose boundaries and dependencies make execution easier. This skill does not coordinate execution, track progress, or verify completed work.
 
 ## Accepts
 
@@ -24,15 +24,19 @@ A user-supplied request, issue, specification, design, existing plan, or other e
 
 ## Approach
 
-Break down the requested work at a useful granularity. Prefer independently verifiable end-to-end slices where feasible; preserve real ordering and cross-cutting work when independent slicing is unsafe, as in migrations or mechanical changes.
+Ground the breakdown in the requested outcome and relevant project evidence. Choose a useful work granularity.
 
-Use only real prerequisites as dependency edges. Respect settled product and design decisions; do not invent material scope, behavior, design choices, or acceptance requirements. Where unresolved decisions block reliable decomposition, identify the affected work and decompose only what does not predetermine them.
+Prefer small, independently verifiable end-to-end slices that cross the necessary layers, leave the system valid, and expose integration assumptions early.
+
+Account for genuine prerequisite refactors, integration work, and ordered or cross-cutting changes when independent slicing would be unsafe or impractical, as in migrations or mechanical changes.
+
+Express only real dependencies, in terms of what the work actually requires. Distinguish prerequisites for starting work from those needed only for integration or completion when it affects execution.
+
+Respect settled product and design decisions; do not invent material scope, behavior, design choices, or acceptance requirements. Where unresolved decisions block reliable decomposition, identify the affected work and decompose only what does not predetermine them.
 
 ## Result
 
 Present work items or ordered steps in a form appropriate to the request, without imposing a mandatory task schema.
-
-Use [tracer-bullets.md](references/tracer-bullets.md) when work-item boundaries or dependency edges need specialized guidance.
 
 Publish to a tracker only when requested and authorized, following the project's existing conventions.
 
