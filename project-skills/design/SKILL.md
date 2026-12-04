@@ -6,24 +6,24 @@ disable-model-invocation: true
 
 # Design
 
-Resolve material design choices into a coherent direction before implementation, not an implementation plan or task-level acceptance contract.
+Resolve material design choices into a coherent direction before implementation. Do not implement, coordinate, or review the work.
 
 ## Approach
 
-Identify consequential choices and constraints. Investigate decision-changing facts proportionately, compare meaningful alternatives against their tradeoffs, and pressure-test the direction with relevant evidence, scenarios, or prototypes.
+Identify the choices and constraints that could change the design. Investigate facts that could change a decision, with effort proportionate to their consequences. Compare viable alternatives against the constraints and tradeoffs. Use evidence, scenarios, or prototypes to test the direction where useful.
 
-Keep detail focused on resolving or communicating design choices, not specification completeness. Adapt techniques and depth to the problem.
+Elaborate the design only as far as needed to resolve or communicate its choices. Do not substitute an implementation plan or task-level acceptance contract for the design.
 
 ## Specialized guidance
 
-Consult references whose concerns could materially affect the design; apply only relevant guidance.
+Consult each reference when its concerns could change the design. Apply only the guidance that addresses the problem.
 
-- [module-design.md](references/module-design.md) for module depth, interfaces, seams, shallow modules, and module or interface alternatives.
+- [module-design.md](references/module-design.md) for module depth, interfaces, seams, restructuring shallow modules, and comparing module or interface alternatives.
 - [system-semantics.md](references/system-semantics.md) for failure behavior, cross-boundary state, operational interfaces, and trust or authority boundaries.
 - [compatibility-and-migration.md](references/compatibility-and-migration.md) when existing callers, data, or deployments constrain the design.
 
 ## Outcome
 
-Present the design in conversation by default. Make material choices concrete through relevant responsibilities, concepts, interfaces, interactions, and invariants; use diagrams or examples where helpful. Explain non-obvious choices and their material evidence or assumptions.
+Present the design in conversation by default. Describe the responsibilities, concepts, interfaces, interactions, and invariants needed to make the chosen direction concrete. Use diagrams or examples where they clarify it. Explain non-obvious choices and the evidence or assumptions that matter to them.
 
-Stop when the requested direction is coherent without silently delegating material choices to implementation. Distinguish settled decisions from remaining uncertainty; if choices remain blocked, present the partial design, what blocks it, and what would make those choices decidable when knowable.
+Stop when the requested direction is coherent and implementation need not invent material design choices. Distinguish settled decisions from remaining uncertainty. If unresolved choices prevent a coherent direction, present the partial design, identify the blockers, and explain what would resolve them if known.
