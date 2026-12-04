@@ -6,36 +6,20 @@ disable-model-invocation: true
 
 # Decompose
 
-## Purpose
-
-Break down engineering work into actionable units whose boundaries and dependencies make execution easier.
-
-## Accepts
-
-A user-supplied request, issue, specification, design, existing plan, or other engineering work.
-
-## Owns
-
-- coverage of the work being broken down;
-- coherent, actionable units with meaningful deliverables;
-- real dependencies and opportunities for independent execution;
-- necessary integration and sequencing work;
-- completion signals grounded in established outcomes and constraints.
+Break the requested engineering work into actionable units before execution. Do not coordinate execution, track progress, or verify completed work.
 
 ## Approach
 
-Break down the requested work at a useful granularity. Prefer independently verifiable end-to-end slices where feasible; preserve real ordering and cross-cutting work when independent slicing is unsafe, as in migrations or mechanical changes.
+Ground the breakdown in the requested outcome and relevant project evidence.
 
-Use only real prerequisites as dependency edges. Respect settled product and design decisions; do not invent material scope, behavior, design choices, or acceptance requirements. Where unresolved decisions block reliable decomposition, identify the affected work and decompose only what does not predetermine them.
+Prefer small end-to-end slices that can be verified independently, cross the necessary layers, leave the system valid, and expose integration assumptions early. Include necessary prerequisite refactors and integration work. Preserve actual sequencing for migrations or other cross-cutting changes that cannot safely or practically be split into independent slices.
 
-## Result
+Add a dependency only if one unit needs another to start, integrate, or complete. Distinguish start dependencies from integration or completion dependencies when the distinction changes which work can proceed in parallel or in what order.
 
-Present work items or ordered steps in a form appropriate to the request, without imposing a mandatory task schema.
+Respect settled product and design decisions. Do not invent material scope, behavior, design choices, or acceptance requirements. Identify work blocked by unresolved decisions; decompose only work that can be defined without deciding those questions.
 
-Use [tracer-bullets.md](references/tracer-bullets.md) when work-item boundaries or dependency edges need specialized guidance.
+## Outcome
 
-Publish to a tracker only when requested and authorized, following the project's existing conventions.
+Present work items or ordered steps covering as much of the requested work as can be reliably decomposed. Give each actionable unit a clear deliverable and a verifiable completion signal grounded in established outcomes and constraints. Distinguish blocked work from ready work. Use a form suited to the request rather than a mandatory task schema.
 
-## Done when
-
-The requested work is accounted for as far as it can be reliably decomposed, actionable units have clear deliverables and completion signals, dependencies represent real constraints, and blocked work is not presented as ready.
+Publish to a tracker only when requested and authorized, following existing project conventions.

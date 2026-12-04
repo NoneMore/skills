@@ -6,47 +6,20 @@ disable-model-invocation: true
 
 # Specify
 
-## Purpose
-
-Turn sufficiently settled intent into a precise contract for the work at hand, so implementation and verification do not need to invent material choices.
-
-## Accepts
-
-Conversation decisions, an issue or request, an existing design, project context, or any combination that is concrete enough to specify without inventing material product or design choices.
-
-## Owns
-
-- the specific problem or outcome being addressed;
-- intended observable behavior and scope at the level the task needs;
-- material settled decisions and constraints that the work must honor;
-- non-goals or boundaries whose omission would create material scope ambiguity;
-- acceptance conditions that distinguish a satisfying result from a non-satisfying one;
-- explicit material unresolved questions when the source material is not yet decision-complete.
-
-Honor established product and design decisions. Surface material conflicts or unresolved choices; resolve them only when delegated, and record the resolution before claiming implementation readiness.
+Turn sufficiently settled intent into a task-scoped contract for implementation and verification before execution. Do not manage execution or verify completed work.
 
 ## Approach
 
-Identify the intent and constraints settled by the request, applicable project evidence, and existing design. Translate them into concrete behavior, boundaries, and acceptance conditions at the granularity needed for the task. Derive necessary consequences of settled requirements without introducing discretionary product or design choices.
+Establish the intended outcome and constraints from the request, settled decisions, and relevant project evidence. Distinguish current behavior from target requirements. Derive necessary consequences of settled requirements without inventing product or design choices.
 
-Use representative scenarios and edge cases to expose ambiguity, contradictions, or missing decisions; do not fill gaps with plausible but ungrounded defaults.
+Use representative scenarios and edge cases to expose ambiguities or contradictions that could affect the contract. Surface material conflicts and unresolved choices; resolve them only when the decision is delegated, and record the resolution. Include detail only if omitting it could change implementation or verification.
 
-Include detail only when its absence could materially change implementation or verification.
+When revising a specification before execution, update affected behavior, scope, constraints, and acceptance conditions together.
 
-## Result
+## Outcome
 
-Present a task-scoped specification with the material outcome, expected behavior, scope, constraints, and acceptance conditions. Clearly distinguish settled requirements from unresolved decisions. Prefer observable acceptance criteria over implementation instructions unless the implementation choice is itself a requirement.
+Specify the outcome, observable behavior, scope, material non-goals, settled decisions, constraints, and acceptance conditions. Prefer observable acceptance criteria to implementation instructions unless the implementation choice is itself a requirement. Use a form suited to the contract rather than a fixed template.
 
-Use the structure that best communicates the contract rather than a mandatory template.
+The contract is sufficient when implementation and verification need not invent material choices. If not, capture settled requirements and identify the decisions blocking a reliable contract.
 
-## Project conventions and default
-
-Follow applicable project conventions for specification form, placement, and change handling. Inspect relevant project instructions and sources of truth when needed to determine whether they apply.
-
-Use a project-prescribed destination when authorized; otherwise return the specification in conversation unless the user requests and authorizes another destination. If a specification file is produced without an applicable project change convention, keep its necessary revision guidance in that file: edit it in place, treat its current body as the requirements for the task, and update materially affected behavior, scope, and acceptance conditions together.
-
-Do not create a separate specification governance document, approval workflow, revision log, or archival process merely to define how the file changes.
-
-## Done when
-
-The specification is precise enough for the current work to be implemented and verified without silently inventing material choices. If that is not yet possible, capture the settled scope and explicitly identify the decisions that still block a reliable contract.
+Follow applicable project conventions for form, placement, and change handling. Consult project instructions to determine which conventions apply when needed. Use a project-prescribed destination when authorized; otherwise return the specification in conversation unless the user requests and authorizes another destination.
