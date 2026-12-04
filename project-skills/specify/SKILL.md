@@ -27,7 +27,7 @@ Honor established product and design decisions. Surface material conflicts or un
 
 ## Approach
 
-Establish the intended outcome and constraints from the request and existing decisions, using relevant project evidence to ground the specification. Distinguish current behavior from target requirements. Translate them into concrete behavior, boundaries, and acceptance conditions at the granularity needed for the task. Derive necessary consequences of settled requirements without introducing discretionary product or design choices.
+Establish the intended outcome and constraints from the request and existing decisions, using relevant project evidence to ground the specification. Distinguish current behavior from target requirements. Translate the settled intent and constraints into concrete behavior, boundaries, and acceptance conditions at the granularity needed for the task. Derive necessary consequences of settled requirements without introducing discretionary product or design choices.
 
 Use representative scenarios and edge cases to expose ambiguity, contradictions, or missing decisions; do not fill gaps with plausible but ungrounded defaults.
 
