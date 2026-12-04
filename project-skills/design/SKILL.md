@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 ## Purpose
 
-Resolve material design choices into a coherent direction before implementation begins, sufficiently clear for the user's requested outcome. This skill does not manage implementation or evaluate its completed result.
+Before implementation begins, resolve material design choices into a coherent direction sufficiently clear for the user's requested outcome. This skill does not implement, coordinate, or review the work.
 
 ## Accepts
 
