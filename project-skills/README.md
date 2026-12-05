@@ -6,7 +6,7 @@ Before materially changing a skill, follow the repository-level [Skill Design Pr
 
 ## Capabilities
 
-- `bootstrap-project` — explicitly initialize or adapt a code-first, change-centered project governance practice without imposing a lifecycle on other skills.
+- `bootstrap-project` — explicitly establish or adapt code-first conventions for organizing and maintaining useful project knowledge.
 - `renew-project` — explicitly improve an established development baseline through bounded documentation, structural, and optional historical cleanup.
 - `design` — resolve material software, domain, architecture, and interface choices into a coherent direction.
 - `review` — independently evaluate an existing result and report evidence-backed findings.
